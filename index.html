@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Gerador de Senhas Aleátório</title>
+</head>
+<body>
+
+     <div class="card">
+    <h1>Gerador de Senhas 🔐</h1>
+
+    <div class="row">
+      <input type="number" id="tamanho" placeholder="Tamanho (4-64)" min="4" max="64" value="12" />
+      <div class="controls">
+        <button id="gerar">Gerar Senha</button>
+        <button id="copiar" class="secondary">Copiar</button>
+      </div>
+    </div>
+
+    <div class="options">
+      <label><input type="checkbox" id="opt-lower" checked> Letras minúsculas (a-z)</label>
+      <label><input type="checkbox" id="opt-upper" checked> Letras maiúsculas (A-Z)</label>
+      <label><input type="checkbox" id="opt-numbers" checked> Números (0-9)</label>
+      <label><input type="checkbox" id="opt-symbols" checked> Símbolos (!@#$...)</label>
+    </div>
+
+    <div id="senha" aria-live="polite"></div>
+    <div class="hint">Dica: use senhas com pelo menos 12 caracteres para maior segurança.</div>
+  </div>
+    
+    <script src="./js/app.js"></script>
+</body>
+</html>
